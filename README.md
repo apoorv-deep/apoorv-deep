@@ -87,28 +87,19 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=apoorv-deep&show_icons=true&bg_color=09090b&title_color=facc15&icon_color=f97316&text_color=f1f5f9&border_color=27272a">
   <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=apoorv-deep&show_icons=true&bg_color=ffffff&title_color=ea580c&icon_color=f97316&text_color=0f172a&border_color=e2e8f0">
-  <img src="https://github-readme-stats.vercel.app/api?username=apoorv-deep&show_icons=true&bg_color=09090b&title_color=facc15&icon_color=f97316&text_color=f1f5f9&border_color=27272a" alt="GitHub Stats" height="175"/>
-</picture>
-<picture>
+  <img src="https://github-readme-stats.vercel.app/api?username=apoorv-deep&show_icons=true&bg_color=09090b&title_color=facc15&icon_color=f97316&text_color=f1f5f9&border_color=27272a" alt="GitHub Stats" width="49%"/>
+</picture><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=apoorv-deep&background=09090b&ring=27272a&fire=f97316&currStreakNum=f1f5f9&currStreakLabel=facc15&sideNums=f1f5f9&sideLabels=f97316&dates=94a3b8&border=27272a">
   <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=apoorv-deep&background=ffffff&ring=e2e8f0&fire=ea580c&currStreakNum=0f172a&currStreakLabel=ea580c&sideNums=0f172a&sideLabels=ea580c&dates=475569&border=e2e8f0">
-  <img src="https://streak-stats.demolab.com/?user=apoorv-deep&background=09090b&ring=27272a&fire=f97316&currStreakNum=f1f5f9&currStreakLabel=facc15&sideNums=f1f5f9&sideLabels=f97316&dates=94a3b8&border=27272a" alt="GitHub Streak" height="175"/>
+  <img src="https://streak-stats.demolab.com/?user=apoorv-deep&background=09090b&ring=27272a&fire=f97316&currStreakNum=f1f5f9&currStreakLabel=facc15&sideNums=f1f5f9&sideLabels=f97316&dates=94a3b8&border=27272a" alt="GitHub Streak" width="49%"/>
 </picture>
 
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=apoorv-deep&layout=compact&bg_color=09090b&title_color=facc15&text_color=f1f5f9&border_color=27272a">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=apoorv-deep&layout=compact&bg_color=ffffff&title_color=ea580c&text_color=0f172a&border_color=e2e8f0">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=apoorv-deep&layout=compact&bg_color=09090b&title_color=facc15&text_color=f1f5f9&border_color=27272a" alt="Top Languages" height="175"/>
-</picture>
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=apoorv-deep&theme=github_dark">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=apoorv-deep&theme=gruvbox">
   <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=apoorv-deep&theme=default">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=apoorv-deep&theme=github_dark" alt="Contribution Activity Graph" width="100%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=apoorv-deep&theme=gruvbox" alt="Contribution Activity Graph" width="100%"/>
 </picture>
 
 <br/>
