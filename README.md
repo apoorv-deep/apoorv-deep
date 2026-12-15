@@ -1,12 +1,4 @@
 <div align="center">
-<!-- Animated Dark / Light Brand Banner with 3D Architecture Backdrop -->
-<!-- <a href="https://apoorvdeep.com/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/apoorv-banner-dark.svg?v=3">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/apoorv-banner-light.svg?v=3">
-    <img src="./assets/apoorv-banner-dark.svg?v=3" alt="Apoorv Deep Sahu — Full-Stack & Backend Software Engineer" width="100%"/>
-  </picture>
-</a> -->
 
 <!-- Full-Width Studio Scene with Swinging Lanyard ID Card -->
 <a href="https://apoorvdeep.com/">
