@@ -1,30 +1,130 @@
-<h1 align="center">Hi 👋, I'm Apoorv Deep Sahu</h1>
+<div align="center">
+
+<!-- Animated Dark / Light Brand Banner -->
+<a href="https://apoorvdeep.com/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/apoorv-banner-dark.svg?v=1">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/apoorv-banner-light.svg?v=1">
+    <img src="./assets/apoorv-banner-dark.svg?v=1" alt="Apoorv Deep Sahu — Full-Stack & Backend Software Engineer" width="100%"/>
+  </picture>
+</a>
+
+</div>
+
+<br/>
+
+<table align="center">
+<tr>
+<td width="38%" align="center" valign="middle">
+
+<!-- Swinging Lanyard Developer ID Card -->
+<a href="https://apoorvdeep.com/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/apoorv-lanyard-dark.svg?v=1">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/apoorv-lanyard-light.svg?v=1">
+    <img src="./assets/apoorv-lanyard-dark.svg?v=1" alt="Apoorv Deep Sahu ID Badge" width="330"/>
+  </picture>
+</a>
+
+</td>
+<td width="62%" valign="middle">
+
+### 🧩 What I Build & How I Deliver
+
+| Area | Details |
+| :--- | :--- |
+| 🏗️ **Custom ERPs** | Attendance, payroll, inventory & approvals in one unified platform ([Explore](https://apoorvdeep.com/services/erp-development/)) |
+| ☁️ **SaaS Platforms** | Multi-tenant products with role permissions, billing & dashboards ([Explore](https://apoorvdeep.com/services/saas-applications/)) |
+| ⚡ **API & Backends** | Secure REST APIs, DB modeling & integrations with Python, Django & FastAPI ([Explore](https://apoorvdeep.com/services/api-backend-engineering/)) |
+| 📱 **Web & Mobile** | Responsive web apps (HTMX) & cross-platform Flutter mobile apps ([Explore](https://apoorvdeep.com/services/website-web-application-development/)) |
+| ⚙️ **5-Step Delivery** | `Discovery` → `Architecture` → `Engineering` → `Security & Testing` → `Cloud Deploy` |
+
+<br/>
+
+> 💡 _"Software should simplify complexity, automate operations, and scale reliably as your business grows."_
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+### 🚀 Featured Production Case Studies
+
+| Project | Category | Engineering Highlights | Case Study |
+| :--- | :--- | :--- | :--- |
+| **WorkSphere HRMS** | Custom ERP | Biometric ZKTeco/eSSL ADMS attendance, shift rosters, payroll, NEFT & PF/ESIC compliance for 50–2,000 employee teams | [Read Case Study](https://apoorvdeep.com/projects/worksphere-hrms/) |
+| **AssetFlow** | SaaS / ERP | Mobile-first asset inventory, tracking, assignments, maintenance & audit compliance | [Read Case Study](https://apoorvdeep.com/projects/assetflow-asset-inventory-tracking-system/) |
+| **ALTIS-KIPS Hospital** | Web App | Pediatric superspeciality healthcare portal highlighting specialties, doctors & emergency care | [Read Case Study](https://apoorvdeep.com/projects/altis-kips-hospital/) |
+| **Unnyanpath Foundation** | Web Platform | Responsive NGO platform focused on community empowerment & digital education access | [Read Case Study](https://apoorvdeep.com/projects/unnyanpath-foundation/) |
+| **Creative Miss** | Custom Web App | Custom portrait commission platform with order workflows & gallery showcase | [Read Case Study](https://apoorvdeep.com/projects/creative-miss-custom-portrait-artist/) |
+
+<br/>
+
+<div align="center">
+
+### 🛠️ Tech Stack & Infrastructure
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,django,fastapi,postgres,mysql,redis,flutter,js,html,css,bootstrap,docker,nginx,linux,git,cloudflare&perline=8&theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,django,fastapi,postgres,mysql,redis,flutter,js,html,css,bootstrap,docker,nginx,linux,git,cloudflare&perline=8&theme=light">
+  <img src="https://skillicons.dev/icons?i=py,django,fastapi,postgres,mysql,redis,flutter,js,html,css,bootstrap,docker,nginx,linux,git,cloudflare&perline=8&theme=dark" alt="Tech Stack"/>
+</picture>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/HTMX-3D72D7?style=flat-square&logo=htmx&logoColor=white" alt="HTMX" />
+<img src="https://img.shields.io/badge/Django%20REST%20Framework-A30000?style=flat-square&logo=django&logoColor=white" alt="DRF" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/GSAP%20%2B%20Lenis-0AE448?style=flat-square&logo=greensock&logoColor=09090b" alt="GSAP" />
+
+<br/>
+
+### 📊 GitHub Stats & Contribution Graph
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-five.vercel.app/api?username=apoorv-deep&show_icons=true&bg_color=09090b&title_color=facc15&icon_color=f97316&text_color=f1f5f9&border_color=27272a">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-sigma-five.vercel.app/api?username=apoorv-deep&show_icons=true&bg_color=ffffff&title_color=ea580c&icon_color=f97316&text_color=0f172a&border_color=e2e8f0">
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=apoorv-deep&show_icons=true&bg_color=09090b&title_color=facc15&icon_color=f97316&text_color=f1f5f9&border_color=27272a" alt="GitHub Stats" width="49%"/>
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats-eight.vercel.app/?user=apoorv-deep&background=09090b&ring=27272a&fire=f97316&currStreakNum=f1f5f9&currStreakLabel=facc15&sideNums=f1f5f9&sideLabels=f97316&dates=94a3b8&border=27272a">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats-eight.vercel.app/?user=apoorv-deep&background=ffffff&ring=e2e8f0&fire=ea580c&currStreakNum=0f172a&currStreakLabel=ea580c&sideNums=0f172a&sideLabels=ea580c&dates=475569&border=e2e8f0">
+  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=apoorv-deep&background=09090b&ring=27272a&fire=f97316&currStreakNum=f1f5f9&currStreakLabel=facc15&sideNums=f1f5f9&sideLabels=f97316&dates=94a3b8&border=27272a" alt="GitHub Streak" width="49%"/>
+</picture>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=apoorv-deep&bg_color=09090b&color=f1f5f9&line=f97316&point=facc15&title_color=facc15&area=true&area_color=f97316">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=apoorv-deep&bg_color=ffffff&color=0f172a&line=ea580c&point=f59e0b&title_color=ea580c&area=true&area_color=fb923c">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=apoorv-deep&bg_color=09090b&color=f1f5f9&line=f97316&point=facc15&title_color=facc15&area=true&area_color=f97316" alt="Contribution Graph" width="100%"/>
+</picture>
+
+<br/>
+
+### 📫 Let's Connect
+
+<a href="https://apoorvdeep.com/"><img src="https://img.shields.io/badge/Portfolio-apoorvdeep.com-facc15?style=for-the-badge&logo=googlechrome&logoColor=09090b&labelColor=18181b" alt="Portfolio"/></a>
+<a href="https://apoorvdeep.com/contact/"><img src="https://img.shields.io/badge/Book%20a%20Call-Free%20Consultation-f97316?style=for-the-badge&logo=calendly&logoColor=ffffff&labelColor=18181b" alt="Book a Call"/></a>
+<a href="https://www.linkedin.com/in/apoorv-deep/"><img src="https://img.shields.io/badge/LinkedIn-apoorv--deep-0A66C2?style=for-the-badge&logo=linkedin&logoColor=ffffff&labelColor=18181b" alt="LinkedIn"/></a>
+<a href="https://apoorvdeep.com/blog/"><img src="https://img.shields.io/badge/Blog-Engineering%20Notes-8b5cf6?style=for-the-badge&logo=rss&logoColor=ffffff&labelColor=18181b" alt="Blog"/></a>
+<a href="mailto:me@apoorvdeep.com"><img src="https://img.shields.io/badge/Email-me@apoorvdeep.com-10b981?style=for-the-badge&logo=gmail&logoColor=ffffff&labelColor=18181b" alt="Email"/></a>
+
+<br/><br/>
+
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=apoorv-deep&label=Profile%20views&color=0e75b6&style=flat" alt="apoorv-deep" />
+  <img src="https://komarev.com/ghpvc/?username=apoorv-deep&color=f97316&style=for-the-badge&label=PROFILE+VIEWS&labelColor=18181b" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/followers/apoorv-deep?style=for-the-badge&color=facc15&labelColor=18181b" alt="Followers"/>
+  <img src="https://img.shields.io/github/stars/apoorv-deep?style=for-the-badge&color=f97316&labelColor=18181b" alt="Stars"/>
 </p>
 
-- 🔧 **Currently working as a Backend Developer** at [Pixel Perfect Strategies](https://pixelperfectstrategies.com/)
-- 🌱 **Currently learning:** Advanced Django, REST API Design, and DevOps fundamentals (Docker, CI/CD, Linux, and Cloud Deployment)
-- 💻 Passionate about building scalable backend systems and automating workflows
-- 🌐 **Connect with me:**
-  - [LinkedIn](https://www.linkedin.com/in/apoorv-deep)
-  - [GitHub](https://github.com/apoorv-deep)
+<br/>
 
----
-
-### 🛠️ Languages & Tools
-
-<p align="left">
-  <a href="https://www.cprogramming.com/" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/c-1.svg" alt="C" width="40" height="40"/></a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/c.svg" alt="C++" width="40" height="40"/></a>
-  <a href="https://www.w3.org/html/" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/html-1.svg" alt="HTML5" width="40" height="40"/></a>
-  <a href="https://www.w3schools.com/css/" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/css-3.svg" alt="CSS3" width="40" height="40"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/javascript-1.svg" alt="JavaScript" width="40" height="40"/></a>
-  <a href="https://getbootstrap.com" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/bootstrap-5-1.svg" alt="Bootstrap" width="40" height="40"/></a>
-  <a href="https://www.php.net" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/php-1.svg" alt="PHP" width="40" height="40"/></a>
-  <a href="https://www.mysql.com/" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/mysql-logo.svg" alt="MySQL" width="40" height="40"/></a>
-  <a href="https://www.python.org" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/python-4.svg" alt="Python" width="40" height="40"/></a>
-  <a href="https://www.djangoproject.com/" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="Django" width="40" height="40"/></a>
-  <a href="https://git-scm.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/></a>
-  <a href="https://www.linux.org/" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/linux-tux.svg" alt="Linux" width="40" height="40"/></a>
+<p align="center">
+  <em>⚡ Code. Automate. Elevate. — <a href="https://apoorvdeep.com/">apoorvdeep.com</a></em>
 </p>
+
+<img src="./assets/wave-amber.svg" width="100%" alt="Animated Wave Footer"/>
+
+</div>
