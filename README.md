@@ -3,63 +3,54 @@
 <!-- Animated Dark / Light Brand Banner -->
 <a href="https://apoorvdeep.com/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/apoorv-banner-dark.svg?v=1">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/apoorv-banner-light.svg?v=1">
-    <img src="./assets/apoorv-banner-dark.svg?v=1" alt="Apoorv Deep Sahu — Full-Stack & Backend Software Engineer" width="100%"/>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/apoorv-banner-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/apoorv-banner-light.svg?v=2">
+    <img src="./assets/apoorv-banner-dark.svg?v=2" alt="Apoorv Deep Sahu — Full-Stack & Backend Software Engineer" width="100%"/>
   </picture>
 </a>
 
-</div>
+<br/><br/>
 
-<br/>
-
-<table align="center">
-<tr>
-<td width="38%" align="center" valign="middle">
-
-<!-- Swinging Lanyard Developer ID Card -->
+<!-- Swinging Lanyard Developer ID Card (Full Size & Mobile-Friendly) -->
 <a href="https://apoorvdeep.com/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/apoorv-lanyard-dark.svg?v=1">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/apoorv-lanyard-light.svg?v=1">
-    <img src="./assets/apoorv-lanyard-dark.svg?v=1" alt="Apoorv Deep Sahu ID Badge" width="330"/>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/apoorv-lanyard-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/apoorv-lanyard-light.svg?v=2">
+    <img src="./assets/apoorv-lanyard-dark.svg?v=2" alt="Apoorv Deep Sahu ID Badge" width="280"/>
   </picture>
 </a>
-
-</td>
-<td width="62%" valign="middle">
-
-### 🧩 What I Build & How I Deliver
-
-| Area | Details |
-| :--- | :--- |
-| 🏗️ **Custom ERPs** | Attendance, payroll, inventory & approvals in one unified platform ([Explore](https://apoorvdeep.com/services/erp-development/)) |
-| ☁️ **SaaS Platforms** | Multi-tenant products with role permissions, billing & dashboards ([Explore](https://apoorvdeep.com/services/saas-applications/)) |
-| ⚡ **API & Backends** | Secure REST APIs, DB modeling & integrations with Python, Django & FastAPI ([Explore](https://apoorvdeep.com/services/api-backend-engineering/)) |
-| 📱 **Web & Mobile** | Responsive web apps (HTMX) & cross-platform Flutter mobile apps ([Explore](https://apoorvdeep.com/services/website-web-application-development/)) |
-| ⚙️ **5-Step Delivery** | `Discovery` → `Architecture` → `Engineering` → `Security & Testing` → `Cloud Deploy` |
 
 <br/>
 
 > 💡 _"Software should simplify complexity, automate operations, and scale reliably as your business grows."_
 
-</td>
-</tr>
-</table>
+</div>
 
-<br/>
+---
+
+### 🧩 What I Build & How I Deliver
+
+| Area | Capabilities | Link |
+| :--- | :--- | :--- |
+| 🏗️ **Custom ERPs** | Attendance, payroll, inventory & approvals in one unified platform | [Explore](https://apoorvdeep.com/services/erp-development/) |
+| ☁️ **SaaS Platforms** | Multi-tenant products with role permissions, billing & dashboards | [Explore](https://apoorvdeep.com/services/saas-applications/) |
+| ⚡ **API & Backends** | Secure REST APIs, DB modeling & integrations (Python, Django, FastAPI) | [Explore](https://apoorvdeep.com/services/api-backend-engineering/) |
+| 📱 **Web & Mobile** | Responsive web apps (HTMX) & cross-platform Flutter mobile apps | [Explore](https://apoorvdeep.com/services/website-web-application-development/) |
+| ⚙️ **5-Step Delivery** | `Discovery` → `Architecture` → `Engineering` → `Security` → `Cloud Deploy` | [Book Call](https://apoorvdeep.com/contact/) |
+
+---
 
 ### 🚀 Featured Production Case Studies
 
 | Project | Category | Engineering Highlights | Case Study |
 | :--- | :--- | :--- | :--- |
-| **WorkSphere HRMS** | Custom ERP | Biometric ZKTeco/eSSL ADMS attendance, shift rosters, payroll, NEFT & PF/ESIC compliance for 50–2,000 employee teams | [Read Case Study](https://apoorvdeep.com/projects/worksphere-hrms/) |
+| **WorkSphere HRMS** | Custom ERP | Biometric ZKTeco/eSSL ADMS attendance, shift rosters, payroll, NEFT & PF/ESIC compliance | [Read Case Study](https://apoorvdeep.com/projects/worksphere-hrms/) |
 | **AssetFlow** | SaaS / ERP | Mobile-first asset inventory, tracking, assignments, maintenance & audit compliance | [Read Case Study](https://apoorvdeep.com/projects/assetflow-asset-inventory-tracking-system/) |
-| **ALTIS-KIPS Hospital** | Web App | Pediatric superspeciality healthcare portal highlighting specialties, doctors & emergency care | [Read Case Study](https://apoorvdeep.com/projects/altis-kips-hospital/) |
-| **Unnyanpath Foundation** | Web Platform | Responsive NGO platform focused on community empowerment & digital education access | [Read Case Study](https://apoorvdeep.com/projects/unnyanpath-foundation/) |
-| **Creative Miss** | Custom Web App | Custom portrait commission platform with order workflows & gallery showcase | [Read Case Study](https://apoorvdeep.com/projects/creative-miss-custom-portrait-artist/) |
+| **ALTIS-KIPS Hospital** | Web App | Pediatric superspeciality healthcare portal for specialties, doctors & patient services | [Read Case Study](https://apoorvdeep.com/projects/altis-kips-hospital/) |
+| **Unnyanpath Foundation** | Web Platform | Responsive NGO platform for community empowerment & digital education access | [Read Case Study](https://apoorvdeep.com/projects/unnyanpath-foundation/) |
+| **Creative Miss** | Custom Web App | Custom portrait commission platform with order tracking & gallery showcase | [Read Case Study](https://apoorvdeep.com/projects/creative-miss-custom-portrait-artist/) |
 
-<br/>
+---
 
 <div align="center">
 
@@ -80,25 +71,33 @@
 
 <br/>
 
-### 📊 GitHub Stats & Contribution Graph
+### 📊 GitHub Stats & Contribution Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-five.vercel.app/api?username=apoorv-deep&show_icons=true&bg_color=09090b&title_color=facc15&icon_color=f97316&text_color=f1f5f9&border_color=27272a">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-sigma-five.vercel.app/api?username=apoorv-deep&show_icons=true&bg_color=ffffff&title_color=ea580c&icon_color=f97316&text_color=0f172a&border_color=e2e8f0">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=apoorv-deep&show_icons=true&bg_color=09090b&title_color=facc15&icon_color=f97316&text_color=f1f5f9&border_color=27272a" alt="GitHub Stats" width="49%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=apoorv-deep&show_icons=true&bg_color=09090b&title_color=facc15&icon_color=f97316&text_color=f1f5f9&border_color=27272a">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=apoorv-deep&show_icons=true&bg_color=ffffff&title_color=ea580c&icon_color=f97316&text_color=0f172a&border_color=e2e8f0">
+  <img src="https://github-readme-stats.vercel.app/api?username=apoorv-deep&show_icons=true&bg_color=09090b&title_color=facc15&icon_color=f97316&text_color=f1f5f9&border_color=27272a" alt="GitHub Stats" height="175"/>
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats-eight.vercel.app/?user=apoorv-deep&background=09090b&ring=27272a&fire=f97316&currStreakNum=f1f5f9&currStreakLabel=facc15&sideNums=f1f5f9&sideLabels=f97316&dates=94a3b8&border=27272a">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats-eight.vercel.app/?user=apoorv-deep&background=ffffff&ring=e2e8f0&fire=ea580c&currStreakNum=0f172a&currStreakLabel=ea580c&sideNums=0f172a&sideLabels=ea580c&dates=475569&border=e2e8f0">
-  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=apoorv-deep&background=09090b&ring=27272a&fire=f97316&currStreakNum=f1f5f9&currStreakLabel=facc15&sideNums=f1f5f9&sideLabels=f97316&dates=94a3b8&border=27272a" alt="GitHub Streak" width="49%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=apoorv-deep&background=09090b&ring=27272a&fire=f97316&currStreakNum=f1f5f9&currStreakLabel=facc15&sideNums=f1f5f9&sideLabels=f97316&dates=94a3b8&border=27272a">
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=apoorv-deep&background=ffffff&ring=e2e8f0&fire=ea580c&currStreakNum=0f172a&currStreakLabel=ea580c&sideNums=0f172a&sideLabels=ea580c&dates=475569&border=e2e8f0">
+  <img src="https://streak-stats.demolab.com/?user=apoorv-deep&background=09090b&ring=27272a&fire=f97316&currStreakNum=f1f5f9&currStreakLabel=facc15&sideNums=f1f5f9&sideLabels=f97316&dates=94a3b8&border=27272a" alt="GitHub Streak" height="175"/>
 </picture>
 
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=apoorv-deep&bg_color=09090b&color=f1f5f9&line=f97316&point=facc15&title_color=facc15&area=true&area_color=f97316">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=apoorv-deep&bg_color=ffffff&color=0f172a&line=ea580c&point=f59e0b&title_color=ea580c&area=true&area_color=fb923c">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=apoorv-deep&bg_color=09090b&color=f1f5f9&line=f97316&point=facc15&title_color=facc15&area=true&area_color=f97316" alt="Contribution Graph" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=apoorv-deep&layout=compact&bg_color=09090b&title_color=facc15&text_color=f1f5f9&border_color=27272a">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=apoorv-deep&layout=compact&bg_color=ffffff&title_color=ea580c&text_color=0f172a&border_color=e2e8f0">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=apoorv-deep&layout=compact&bg_color=09090b&title_color=facc15&text_color=f1f5f9&border_color=27272a" alt="Top Languages" height="175"/>
+</picture>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=apoorv-deep&theme=github_dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=apoorv-deep&theme=default">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=apoorv-deep&theme=github_dark" alt="Contribution Activity Graph" width="100%"/>
 </picture>
 
 <br/>
