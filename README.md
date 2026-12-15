@@ -1,26 +1,12 @@
 <div align="center">
-
 <!-- Animated Dark / Light Brand Banner with 3D Architecture Backdrop -->
-<a href="https://apoorvdeep.com/">
+<!-- <a href="https://apoorvdeep.com/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/apoorv-banner-dark.svg?v=3">
     <source media="(prefers-color-scheme: light)" srcset="./assets/apoorv-banner-light.svg?v=3">
     <img src="./assets/apoorv-banner-dark.svg?v=3" alt="Apoorv Deep Sahu — Full-Stack & Backend Software Engineer" width="100%"/>
   </picture>
-</a>
-
-<br/>
-
-<!-- Animated Typing Intro -->
-<a href="https://apoorvdeep.com/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=21&duration=3200&pause=900&color=FACC15&center=true&vCenter=true&width=680&height=42&lines=Custom+ERP+Systems+%E2%80%A2+Multi-Tenant+SaaS;Backend+Engineering+%E2%80%A2+Django+%26+FastAPI;Web+%26+Cross-Platform+Flutter+Apps;Code.+Automate.+Elevate.+%E2%80%A2+apoorvdeep.com">
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=21&duration=3200&pause=900&color=EA580C&center=true&vCenter=true&width=680&height=42&lines=Custom+ERP+Systems+%E2%80%A2+Multi-Tenant+SaaS;Backend+Engineering+%E2%80%A2+Django+%26+FastAPI;Web+%26+Cross-Platform+Flutter+Apps;Code.+Automate.+Elevate.+%E2%80%A2+apoorvdeep.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=21&duration=3200&pause=900&color=FACC15&center=true&vCenter=true&width=680&height=42&lines=Custom+ERP+Systems+%E2%80%A2+Multi-Tenant+SaaS;Backend+Engineering+%E2%80%A2+Django+%26+FastAPI;Web+%26+Cross-Platform+Flutter+Apps;Code.+Automate.+Elevate.+%E2%80%A2+apoorvdeep.com" alt="Typing SVG"/>
-  </picture>
-</a>
-
-<br/><br/>
+</a> -->
 
 <!-- Full-Width Studio Scene with Swinging Lanyard ID Card -->
 <a href="https://apoorvdeep.com/">
@@ -34,6 +20,21 @@
 <br/>
 
 > 💡 _"Software should simplify complexity, automate operations, and scale reliably as your business grows."_
+
+<br/>
+
+<!-- Animated Typing Intro -->
+<a href="https://apoorvdeep.com/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=21&duration=3200&pause=900&color=FACC15&center=true&vCenter=true&width=680&height=42&lines=Custom+ERP+Systems+%E2%80%A2+Multi-Tenant+SaaS;Backend+Engineering+%E2%80%A2+Django+%26+FastAPI;Web+%26+Cross-Platform+Flutter+Apps;Code.+Automate.+Elevate.+%E2%80%A2+apoorvdeep.com">
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=21&duration=3200&pause=900&color=EA580C&center=true&vCenter=true&width=680&height=42&lines=Custom+ERP+Systems+%E2%80%A2+Multi-Tenant+SaaS;Backend+Engineering+%E2%80%A2+Django+%26+FastAPI;Web+%26+Cross-Platform+Flutter+Apps;Code.+Automate.+Elevate.+%E2%80%A2+apoorvdeep.com">
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=21&duration=3200&pause=900&color=FACC15&center=true&vCenter=true&width=680&height=42&lines=Custom+ERP+Systems+%E2%80%A2+Multi-Tenant+SaaS;Backend+Engineering+%E2%80%A2+Django+%26+FastAPI;Web+%26+Cross-Platform+Flutter+Apps;Code.+Automate.+Elevate.+%E2%80%A2+apoorvdeep.com" alt="Typing SVG"/>
+  </picture>
+</a>
+
+<br/>
+
+
 
 </div>
 
@@ -68,9 +69,9 @@
 ### 🛠️ Tech Stack & Infrastructure
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,django,fastapi,postgres,mysql,redis,flutter,js,html,css,bootstrap,docker,nginx,linux,git,cloudflare&perline=8&theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,django,fastapi,postgres,mysql,redis,flutter,js,html,css,bootstrap,docker,nginx,linux,git,cloudflare&perline=8&theme=light">
-  <img src="https://skillicons.dev/icons?i=py,django,fastapi,postgres,mysql,redis,flutter,js,html,css,bootstrap,docker,nginx,linux,git,cloudflare&perline=8&theme=dark" alt="Tech Stack"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cdjango%2Cfastapi%2Cpostgres%2Cmysql%2Credis%2Cflutter%2Cjs%2Chtml%2Ccss%2Cbootstrap%2Cdocker%2Cnginx%2Clinux%2Cgit%2Ccloudflare&perline=8&theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cdjango%2Cfastapi%2Cpostgres%2Cmysql%2Credis%2Cflutter%2Cjs%2Chtml%2Ccss%2Cbootstrap%2Cdocker%2Cnginx%2Clinux%2Cgit%2Ccloudflare&perline=8&theme=light">
+  <img src="https://skillicons.dev/icons?i=py%2Cdjango%2Cfastapi%2Cpostgres%2Cmysql%2Credis%2Cflutter%2Cjs%2Chtml%2Ccss%2Cbootstrap%2Cdocker%2Cnginx%2Clinux%2Cgit%2Ccloudflare&perline=8&theme=dark" alt="Tech Stack"/>
 </picture>
 
 <br/><br/>
